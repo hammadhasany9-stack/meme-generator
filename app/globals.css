@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-primary: #a855f7; /* Purple */
+  --color-zinc-950: #09090b;
+  --color-zinc-900: #18181b;
+  --color-zinc-800: #27272a;
+}
+
+@layer base {
+  :root {
+    /* These are now PERMANENT dark colors */
+    --background: 240 10% 3.9%;   /* Deep Charcoal */
+    --foreground: 0 0% 98%;       /* Near White text */
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --primary: 270 91% 65%;      /* Purple Primary */
+    --border: 240 3.7% 15.9%;     /* Subtle gray border */
+    --input: 240 3.7% 15.9%;
+    --radius: 1rem;
+  }
+}
+
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+  }
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-family: 'Poppins', sans-serif;
+  }
+}
+/* Force the Fabric.js wrapper to fill the parent container */
+.canvas-container {
+  width: 100% !important;
+  height: 100% !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+}
+
+canvas {
+  outline: none;
+}
